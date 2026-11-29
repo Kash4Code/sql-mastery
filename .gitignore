@@ -1,0 +1,9 @@
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Local scratch or temporary SQL files
+scratch.sql
+*_scratch.sql
