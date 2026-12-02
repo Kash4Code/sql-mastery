@@ -9,4 +9,4 @@ FROM lab_tests
 WHERE test_status = 'completed'
 GROUP BY panel_name 
 HAVING COUNT(DISTINCT test_id) >= 2
-ORDER BY slowest_tat_hours DESC, panel_name ASC 
+ORDER BY slowest_tat_hours DESC, panel_name  ASC  
